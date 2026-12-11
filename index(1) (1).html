@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Bachelor of Secondary Education major in English at the University of Camarines Norte.">
+  <title>BSEd-English | University of Camarines Norte</title>
+  <style>
+    :root{
+      --deep:#32145e;--purple:#6036a0;--lavender:#b99ae8;
+      --pale:#f2ecfa;--ink:#241b31;--muted:#655b70;--white:#fff;
+      --shadow:0 12px 34px rgba(50,20,94,.12);--radius:20px;
+    }
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit}
+    .topbar{background:var(--deep);color:#fff;text-align:center;padding:7px 16px;font-size:.86rem;letter-spacing:.2px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);box-shadow:0 3px 18px rgba(30,10,50,.08);backdrop-filter:blur(10px)}
+    .navwrap{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+    .brand img{width:48px;height:48px;object-fit:contain}
+    .brandtext{line-height:1.25}
+    .brandtext strong{display:block;color:var(--deep);font-size:1rem}
+    .brandtext span{font-size:.76rem;color:var(--muted)}
+    nav{display:flex;align-items:center;gap:5px}
+    nav a{font-size:.83rem;font-weight:700;text-decoration:none;color:var(--deep);padding:8px 10px;border-radius:9px}
+    nav a:hover,nav a:focus{background:var(--pale);color:var(--purple)}
+    .menu{display:none;border:0;background:var(--deep);color:#fff;border-radius:10px;padding:9px 12px;font-size:1.1rem}
+    .hero{background:linear-gradient(115deg,rgba(35,12,67,.88),rgba(74,39,119,.66)),url('images/ucn-campus.jpg') center/cover no-repeat;min-height:510px;display:flex;align-items:center;color:#fff}
+    .hero-inner{max-width:1160px;width:100%;margin:auto;padding:80px 24px}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700;color:#e2d2fa}
+    h1{font-size:clamp(2.25rem,5vw,4.2rem);line-height:1.12;max-width:780px;margin:14px 0 18px}
+    .hero p{font-size:1.08rem;max-width:680px;color:#f5efff}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:999px;font-weight:700;border:2px solid #fff}
+    .btn.primary{background:#fff;color:var(--deep)}
+    .btn.outline{color:#fff}
+    .btn:hover{transform:translateY(-2px)}
+    .section{padding:76px 22px}
+    .section.alt{background:var(--pale)}
+    .container{max-width:1100px;margin:auto}
+    .section-head{text-align:center;max-width:760px;margin:0 auto 38px}
+    .kicker{color:var(--purple);font-weight:800;text-transform:uppercase;letter-spacing:1.8px;font-size:.76rem}
+    h2{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.2;color:var(--deep);margin:8px 0 12px}
+    .section-head p{color:var(--muted);margin:0}
+    .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .panel{background:#fff;padding:28px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .panel h3{color:var(--deep);margin-top:0}
+    .campus-card{min-height:300px;border-radius:var(--radius);background:linear-gradient(145deg,rgba(50,20,94,.1),rgba(96,54,160,.22)),url('images/ucn-campus.jpg') center/cover;box-shadow:var(--shadow)}
+    .pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+    .pill{background:var(--pale);color:var(--deep);font-size:.82rem;font-weight:700;padding:7px 12px;border-radius:999px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .statement{border-left:5px solid var(--lavender);background:#fff;padding:24px;border-radius:0 15px 15px 0;box-shadow:var(--shadow)}
+    .statement h3{margin:0 0 8px;color:var(--purple)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #eee7f7;padding:23px;border-radius:17px;box-shadow:var(--shadow)}
+    .card .num{width:38px;height:38px;border-radius:12px;background:var(--pale);color:var(--purple);display:grid;place-items:center;font-weight:800;margin-bottom:13px}
+    .card h3{color:var(--deep);font-size:1.08rem;margin:0 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .activities{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .activity{display:grid;grid-template-columns:150px 1fr;gap:17px;align-items:center;background:#fff;padding:14px;border-radius:16px;box-shadow:var(--shadow)}
+    .activity img,.gallery img{width:100%;height:135px;object-fit:cover;border-radius:12px;background:var(--pale)}
+    .activity h3{margin:0 0 5px;color:var(--deep);font-size:1.05rem}
+    .activity p{margin:0;color:var(--muted);font-size:.9rem}
+    .org{display:flex;align-items:center;gap:16px;margin:0 auto 28px;max-width:760px;background:#fff;padding:18px 22px;border-radius:16px;box-shadow:var(--shadow)}
+    .org img{width:76px;height:76px;object-fit:contain}
+    .org h3{margin:0;color:var(--deep)}
+    .org p{margin:3px 0 0;color:var(--muted);font-size:.9rem}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .gallery figure{margin:0;background:#fff;padding:10px;border-radius:15px;box-shadow:var(--shadow)}
+    .gallery img{height:190px}
+    figcaption{font-weight:700;color:var(--deep);padding:9px 4px 3px;font-size:.92rem}
+    .reference-list{max-width:850px;margin:auto}
+    .reference-list li{margin:12px 0;color:var(--muted)}
+    .reference-list a{color:var(--purple);font-weight:700}
+    .note{font-size:.86rem;color:var(--muted);background:#fff;padding:14px 17px;border-radius:12px;margin-top:20px}
+    footer{background:var(--deep);color:#eee4fb;text-align:center;padding:30px 20px}
+    footer strong{color:#fff}
+    footer a{color:#fff}
+    .backtop{display:inline-block;margin-top:10px;color:#fff;text-decoration:none;font-weight:700}
+    @media(max-width:900px){
+      nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:12px 20px 18px;box-shadow:0 12px 20px rgba(30,10,50,.1);flex-direction:column;align-items:stretch}
+      nav.open{display:flex}nav a{padding:11px 12px}.menu{display:block}
+      .cards{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:650px){
+      .brand img{width:42px;height:42px}.brandtext strong{font-size:.9rem}.brandtext span{font-size:.68rem}
+      .hero{min-height:470px}.hero-inner{padding:65px 22px}
+      .section{padding:58px 17px}.intro-grid,.two-col,.activities{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}.activity{grid-template-columns:112px 1fr}.activity img{height:112px}
+      .gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:140px}
+      .org{align-items:flex-start}.org img{width:60px;height:60px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">University of Camarines Norte · College of Education</div>
+  <header>
+    <div class="navwrap">
+      <a class="brand" href="#home" aria-label="BSEd English home">
+        <img src="images/ucn-logo.png" alt="University of Camarines Norte logo">
+        <span class="brandtext"><strong>BSEd-English</strong><span>College of Education · UCN</span></span>
+      </a>
+      <button class="menu" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#careers">Careers</a>
+        <a href="#skills">Skills</a><a href="#activities">Activities</a><a href="#gallery">Gallery</a><a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Bachelor of Secondary Education</div>
+        <h1>Major in English</h1>
+        <p>Shaping future educators through language, literature, communication, and meaningful learning.</p>
+        <p>Discover a program that develops passionate, knowledgeable, and skilled future English educators. Explore the world of language and literature while preparing to inspire the next generation of learners.</p>
+        <div class="actions"><a class="btn primary" href="#about">Explore the Program</a><a class="btn outline" href="#activities">Student Life</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Get to know the program</div><h2>About the Program</h2><p>Learn what BSEd-English is about and how it prepares future secondary English teachers.</p></div>
+        <div class="intro-grid">
+          <div class="panel">
+            <h3>Bachelor of Secondary Education Major in English</h3>
+            <p>The Bachelor of Secondary Education major in English (BSEd-English), under the College of Education of the University of Camarines Norte, is a teacher education program that prepares students to become future English educators.</p>
+            <p>The program develops English language proficiency, literary understanding, communication, critical thinking, and teaching competencies. It also introduces future teachers to instructional approaches that support meaningful and effective learning.</p>
+            <div class="pillrow"><span class="pill">Language</span><span class="pill">Literature</span><span class="pill">Communication</span><span class="pill">Teaching</span></div>
+          </div>
+          <div class="campus-card" role="img" aria-label="University campus photograph"></div>
+        </div>
+        <div class="section-head" style="margin-top:55px"><div class="kicker">Institutional direction</div><h2>University Vision and Mission</h2></div>
+        <div class="two-col">
+          <div class="statement"><h3>University Vision</h3><p>A Transformative Borderless University Empowering Sustainable Communities.</p></div>
+          <div class="statement"><h3>University Mission</h3><p>We commit to providing accessible, innovative, and values-driven education that nurtures community-responsive and globally competent changemakers through culture, leadership, instruction, research, extensions, and partnerships for sustainable community development.</p></div>
+        </div>
+        <div class="panel" style="margin-top:20px">
+          <h3>Program Purpose</h3>
+          <p>To develop dedicated and knowledgeable English educators who can create meaningful learning experiences, inspire students, and contribute positively to the field of education.</p>
+          <h3>Program Goals</h3>
+          <ol>
+            <li>Develop effective English communication skills.</li>
+            <li>Strengthen knowledge and appreciation of the English language and literature.</li>
+            <li>Promote critical thinking, creativity, and analytical skills.</li>
+            <li>Develop effective teaching strategies and classroom management skills.</li>
+            <li>Prepare competent, ethical, and responsible future English educators.</li>
+          </ol>
+          <p class="note">The program purpose and goals above are student-prepared summaries for this website. They are not presented as official department statements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="careers">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Where the degree can lead</div><h2>Career Opportunities</h2><p>BSEd-English graduates may pursue teaching and other language- and education-related career paths.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01</div><h3>Secondary English Teacher</h3><p>Teaches English language, grammar, reading, writing, and literature to secondary-level students.</p></article>
+          <article class="card"><div class="num">02</div><h3>ESL Teacher</h3><p>Helps learners develop English proficiency and communicate more confidently in different settings.</p></article>
+          <article class="card"><div class="num">03</div><h3>Literature Teacher</h3><p>Guides students in understanding literary works, genres, themes, and cultural or historical contexts.</p></article>
+          <article class="card"><div class="num">04</div><h3>Curriculum Specialist</h3><p>Contributes to the development, evaluation, and improvement of educational programs and learning materials.</p></article>
+          <article class="card"><div class="num">05</div><h3>Private Tutor</h3><p>Provides individualized academic support and English lessons based on a learner's needs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head"><div class="kicker">What students develop</div><h2>Skills and Competencies Developed</h2><p>The program helps students build knowledge and practical skills for teaching English effectively.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01</div><h3>English Language Proficiency</h3><p>Builds knowledge of grammar and vocabulary, and strengthens reading, writing, speaking, listening, and pronunciation.</p></article>
+          <article class="card"><div class="num">02</div><h3>Communication Skills</h3><p>Develops the ability to express ideas clearly and effectively through spoken and written communication.</p></article>
+          <article class="card"><div class="num">03</div><h3>Literary Appreciation and Analysis</h3><p>Strengthens the ability to understand literary works, interpret themes, and recognize cultural significance.</p></article>
+          <article class="card"><div class="num">04</div><h3>Critical Thinking and Creativity</h3><p>Encourages learners to analyze information, evaluate perspectives, solve problems, and develop ideas.</p></article>
+          <article class="card"><div class="num">05</div><h3>Teaching and Instructional Skills</h3><p>Builds skills in lesson planning, preparing instructional materials, selecting strategies, and assessing learning.</p></article>
+          <article class="card"><div class="num">06</div><h3>Classroom Management</h3><p>Develops the ability to maintain a positive learning environment and encourage student participation.</p></article>
+          <article class="card"><div class="num">07</div><h3>Research and Information Literacy</h3><p>Develops the ability to conduct research, assess source credibility, and use information responsibly.</p></article>
+          <article class="card"><div class="num">08</div><h3>Professionalism and Ethical Responsibility</h3><p>Promotes integrity, accountability, respect, and responsible professional conduct.</p></article>
+        </div>
+        <p class="note">These competencies are presented as a student-prepared overview of skills relevant to BSEd-English, not as a verbatim official UCN competency list.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="activities">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Learning beyond the classroom</div><h2>Student Activities and Achievements</h2><p>Student experiences, celebrations, and shared accomplishments help make college life meaningful.</p></div>
+        <div class="org">
+          <img src="images/morcell-logo.png" alt="MORCELL organization logo">
+          <div><h3>MORCELL</h3><p>Members of Resolute Students of English Language and Literature</p></div>
+        </div>
+        <div class="activities">
+          <article class="activity"><img src="images/freshmen-salubong.jpg" alt="Freshmen Salubong activity"><div><h3>Freshmen Salubong</h3><p>A welcoming activity for new students as they begin their college journey.</p></div></article>
+          <article class="activity"><img src="images/buwan-ng-wika.jpg" alt="Buwan ng Wika celebration"><div><h3>Buwan ng Wika</h3><p>A celebration recognizing the importance of language and Filipino cultural identity.</p></div></article>
+          <article class="activity"><img src="images/buwan-ng-wika-award-1.jpg" alt="Buwan ng Wika award photo"><div><h3>Buwan ng Wika Award</h3><p>A moment recognizing student participation and achievement during the celebration.</p></div></article>
+          <article class="activity"><img src="images/buwan-ng-wika-award-2.jpg" alt="Buwan ng Wika award photo"><div><h3>Buwan ng Wika Award</h3><p>A snapshot of another award or recognition from the Buwan ng Wika event.</p></div></article>
+          <article class="activity"><img src="images/teachers-day.jpg" alt="Teachers' Day celebration"><div><h3>Teachers' Day</h3><p>A tribute celebrating teachers and their contributions to education.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Moments worth remembering</div><h2>Gallery</h2><p>A collection of activities and experiences from the BSEd-English student community.</p></div>
+        <div class="gallery">
+          <figure><img src="images/freshmen-salubong.jpg" alt="Freshmen Salubong"><figcaption>Freshmen Salubong</figcaption></figure>
+          <figure><img src="images/buwan-ng-wika.jpg" alt="Buwan ng Wika"><figcaption>Buwan ng Wika</figcaption></figure>
+          <figure><img src="images/buwan-ng-wika-award-1.jpg" alt="Buwan ng Wika award"><figcaption>Buwan ng Wika Award</figcaption></figure>
+          <figure><img src="images/buwan-ng-wika-award-2.jpg" alt="Buwan ng Wika award"><figcaption>Buwan ng Wika Award</figcaption></figure>
+          <figure><img src="images/teachers-day.jpg" alt="Teachers' Day"><figcaption>Teachers' Day</figcaption></figure>
+          <figure><img src="images/ucn-campus.jpg" alt="University campus"><figcaption>University Campus</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="references">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Sources and further information</div><h2>References</h2><p>Visit the university's official website for institutional information and updates.</p></div>
+        <div class="panel reference-list">
+          <ol>
+            <li><strong>University of Camarines Norte.</strong> Official University Website. <a href="https://ucn.edu.ph/UCN/" target="_blank" rel="noopener noreferrer">https://ucn.edu.ph/UCN/</a></li>
+            <li><strong>University of Camarines Norte.</strong> Matched Future Jobs information, as presented through the university's official website. <a href="https://ucn.edu.ph/UCN/" target="_blank" rel="noopener noreferrer">Visit UCN</a></li>
+          </ol>
+          <p class="note">The university vision and mission displayed on this website use the updated wording supplied for this project. The program overview, purpose, goals, and skills descriptions are student-prepared summaries. Confirm any official program details with UCN before treating them as institutional policy.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Bachelor of Secondary Education Major in English</strong><br>
+    College of Education · University of Camarines Norte<br>
+    <span>Learning language. Appreciating literature. Inspiring learners.</span><br>
+    <a class="backtop" href="#home">Back to top ↑</a>
+  </footer>
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const mainNav = document.getElementById('mainNav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.textContent = isOpen ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.textContent = '☰';
+      });
+    });
+  </script>
+</body>
+</html>
